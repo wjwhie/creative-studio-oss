@@ -1,0 +1,13 @@
+# Downloaded upstream skills live in the prepared cloud environment.
+# To permanently vendor them, deliberately review them first and use git add -f.
+.agents/skills/design-taste-frontend/
+.agents/skills/impeccable/
+.agents/skills/diagram-design/
+.agents/skills/huashu-design/
+.agents/skills/design-language/
+.agents/skills/.studio-*/
+__pycache__/
+.env
+.env.*
+!.env.example
+node_modules/

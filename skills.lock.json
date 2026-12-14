@@ -1,0 +1,45 @@
+[
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "path": "skills/taste-skill",
+    "name": "design-taste-frontend",
+    "license": "MIT",
+    "extra": [
+      "LICENSE"
+    ],
+    "adaptation": "Remove Claude-specific automatic hooks from SKILL.md."
+  },
+  {
+    "repo": "pbakaus/impeccable",
+    "commit": "446a8aa66ce04ca9cfc5290c8b6352507cb57942",
+    "path": ".agents/skills/impeccable",
+    "name": "impeccable",
+    "license": "Apache-2.0",
+    "extra": [
+      "LICENSE",
+      "NOTICE.md"
+    ]
+  },
+  {
+    "repo": "cathrynlavery/diagram-design",
+    "commit": "28471cd234817497e551aac4bbbdd4120ea800ef",
+    "path": "skills/diagram-design",
+    "name": "diagram-design",
+    "license": "MIT",
+    "extra": [
+      "LICENSE",
+      "THIRD_PARTY_LICENSES.md"
+    ]
+  },
+  {
+    "repo": "ara-mkr/claude-artisan",
+    "commit": "ae6d3add319e7be885f8b02fc0feec8085b0bfc1",
+    "path": "design-language",
+    "name": "design-language",
+    "license": "MIT",
+    "extra": [
+      "LICENSE"
+    ]
+  }
+]
