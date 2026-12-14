@@ -60,6 +60,16 @@ This is an early-stage project. External adoption and reliable implicit invocati
 
 The release candidate intentionally excludes downloaded third-party skill directories and prebuilt plugin archives. Full-bundle redistribution requires a separate asset and dependency license review.
 
+## Startup routing diagnosis (opt-in)
+
+If the task starts outside this repository, its AGENTS.md may not be in scope. Inspect the actual startup directory before changing anything:
+
+```sh
+python3 scripts/routing-preflight.py --root /path/to/task-startup
+```
+
+The JSON report lists local/user skill files and hashes, detects the managed rule and an override file. It does not prove runtime discovery or invocation. On POSIX, an explicitly selected existing startup directory can be configured with the same command plus `--install`. Existing instructions are preserved; conflicts and overrides are rejected. Start a fresh task after setup. See [controlled routing experiments](docs/routing-experiment.md).
+
 ## Offline regression tests
 
 ```sh

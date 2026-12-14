@@ -25,3 +25,7 @@ Seven fixture tests are included. They cover read-only checks, matching and mism
 ## Publication notes
 
 This source-only edition is published as a fresh repository without the private development repository's history. MIT licensing for original files was approved on 2026-12-14. External adoption and reliable implicit invocation across all hosts are not claimed.
+
+## Startup preflight regression (2026-12-14)
+
+A startup directory check and opt-in rule installer were added to address a plausible scope mismatch. Fourteen offline tests ran successfully in a Linux Python environment (seven installer and seven preflight tests); no real Codex model invocation or upstream downloads were exercised. The preflight reports file presence, not injection. See routing-experiment.md for the live acceptance protocol.
